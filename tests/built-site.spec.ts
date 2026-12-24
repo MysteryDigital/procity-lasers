@@ -81,17 +81,19 @@ test.describe('per-page', () => {
       // DOM outline: headings, landmarks, internal link list (hashed asset URLs excluded)
       const outline = await page.evaluate(() => {
         const lines: string[] = [];
+        const links: string[] = [];
         const walker = document.body.querySelectorAll('h1,h2,h3,h4,header,nav,main,footer,aside,section[aria-label],section[aria-labelledby],form,a[href]');
         walker.forEach((e) => {
           const t = e.tagName.toLowerCase();
           const text = (e.textContent || '').replace(/\s+/g, ' ').trim().slice(0, 80);
           if (t === 'a') {
             const h = e.getAttribute('href')!;
-            if (!h.startsWith('/_astro/')) lines.push(`link ${h} "${text}"`);
+            if (!h.startsWith('/_astro/')) links.push(`link ${h} "${text}"`);
           } else if (/^h\d$/.test(t)) lines.push(`${t} "${text}"`);
           else lines.push(`<${t}${e.getAttribute('aria-label') ? ` aria-label="${e.getAttribute('aria-label')}"` : ''}>`);
         });
-        return lines.join('\n') + '\n';
+        // links sorted: getCollection() order depends on the filesystem, so card order differs between machines
+        return [...lines, ...links.sort()].join('\n') + '\n';
       });
       expect(outline).toMatchSnapshot(`outline${route === '/' ? '/index' : route.replace(/\/$/, '')}.txt`);
     });
@@ -101,7 +103,7 @@ test.describe('per-page', () => {
 test('rendered text of a few pages is stable', async ({ page }) => {
   // Catches markdown/content-collection and component rendering changes beyond the outline.
   const out: string[] = [];
-  for (const r of ['/', '/about/', '/privacy-policy/', '/services/graffiti/', '/work/']) {
+  for (const r of ['/', '/about/', '/privacy-policy/', '/services/graffiti/', '/contact/']) {
     await page.goto(r);
     const t = await page.locator('main').innerText();
     out.push(`## ${r}\n${t.replace(/[ \t]+/g, ' ').replace(/\n{2,}/g, '\n').trim()}\n`);
