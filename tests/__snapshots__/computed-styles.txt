@@ -1,0 +1,52 @@
+body
+  color: rgb(65, 65, 62)
+  backgroundColor: rgb(246, 245, 242)
+  fontFamily: "DM Sans", system-ui, sans-serif
+  fontSize: 16px
+  fontWeight: 400
+  paddingTop: 0px
+  display: block
+h1
+  color: rgb(246, 245, 242)
+  backgroundColor: rgba(0, 0, 0, 0)
+  fontFamily: "DM Sans", system-ui, sans-serif
+  fontSize: 64px
+  fontWeight: 300
+  paddingTop: 0px
+  display: block
+main h2
+  color: rgb(65, 65, 62)
+  backgroundColor: rgba(0, 0, 0, 0)
+  fontFamily: "DM Sans", system-ui, sans-serif
+  fontSize: 44px
+  fontWeight: 300
+  paddingTop: 0px
+  display: block
+header
+  color: rgb(65, 65, 62)
+  backgroundColor: rgba(0, 0, 0, 0)
+  fontFamily: "DM Sans", system-ui, sans-serif
+  fontSize: 16px
+  fontWeight: 400
+  paddingTop: 0px
+  display: block
+footer
+  color: rgb(65, 65, 62)
+  backgroundColor: rgb(15, 45, 63)
+  fontFamily: "DM Sans", system-ui, sans-serif
+  fontSize: 16px
+  fontWeight: 400
+  paddingTop: 0px
+  display: block
+main a
+  color: rgb(18, 50, 78)
+  backgroundColor: rgb(246, 245, 242)
+  fontFamily: "DM Sans", system-ui, sans-serif
+  fontSize: 14px
+  fontWeight: 500
+  paddingTop: 0px
+  display: flex
+--color-neutral-dark: 65 65 62
+--color-neutral-light: 215 215 215
+--color-accent: 18 50 78
+--color-surface-dark: 15 45 63
