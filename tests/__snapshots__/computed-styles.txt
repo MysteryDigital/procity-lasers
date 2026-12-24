@@ -46,7 +46,7 @@ main a
   fontWeight: 500
   paddingTop: 0px
   display: flex
---color-neutral-dark: 65 65 62
---color-neutral-light: 215 215 215
---color-accent: 18 50 78
---color-surface-dark: 15 45 63
+--color-neutral-dark: rgb(65 65 62)
+--color-neutral-light: rgb(215 215 215)
+--color-accent: rgb(18 50 78)
+--color-surface-dark: rgb(15 45 63)

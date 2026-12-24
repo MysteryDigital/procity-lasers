@@ -186,7 +186,7 @@ Erasure — ask us to delete your data where there is no legitimate reason to ke
 Restriction — ask us to pause processing of your data in certain circumstances
 Objection — object to processing based on legitimate interests
 Portability — receive your data in a structured, machine-readable format
-To exercise any of these rights, email info@procitylasers.com . We will respond within one month.
+To exercise any of these rights, email info@procitylasers.com. We will respond within one month.
 Complaints
 If you believe we have handled your data incorrectly, you have the right to lodge a complaint with the Information Commissioner's Office (ICO), the UK supervisory authority for data protection.
 ico.org.uk/make-a-complaint
