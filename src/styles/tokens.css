@@ -1,6 +1,19 @@
-@tailwind base;
-@tailwind components;
-@tailwind utilities;
+@import 'tailwindcss';
+
+/* Replaces the default palette (as tailwind.config.mjs did); channels live in :root below */
+@theme {
+  --color-*: initial;
+  --color-neutral-dark:  rgb(var(--rgb-neutral-dark));
+  --color-neutral-mid:   rgb(var(--rgb-neutral-mid));
+  --color-neutral-light: rgb(var(--rgb-neutral-light));
+  --color-accent:        rgb(var(--rgb-accent));
+  --color-surface-dark:  rgb(var(--rgb-surface-dark));
+  --color-surface:       rgb(var(--rgb-surface));
+  --color-on-surface:    rgb(var(--rgb-on-surface));
+  --color-transparent:   transparent;
+  --color-current:       currentColor;
+  --font-sans: 'DM Sans', system-ui, sans-serif;
+}
 
 @layer base {
   html {
@@ -11,30 +24,30 @@
 
 :root {
   /* Space-separated RGB channels — required for Tailwind opacity modifiers (e.g. bg-accent/50) */
-  --color-neutral-dark:  65 65 62;     /* #41413e — warm charcoal, primary text / dark surfaces */
-  --color-neutral-mid:   107 107 107;  /* #6b6b6b — mid grey, secondary text / borders */
-  --color-neutral-light: 215 215 215;  /* #d7d7d7 — light grey, dividers */
+  --rgb-neutral-dark:  65 65 62;     /* #41413e — warm charcoal, primary text / dark surfaces */
+  --rgb-neutral-mid:   107 107 107;  /* #6b6b6b — mid grey, secondary text / borders */
+  --rgb-neutral-light: 215 215 215;  /* #d7d7d7 — light grey, dividers */
 
-  --color-accent:        18 50 78;     /* #12324e — deep navy-blue, hero bg / CTA / dark section backgrounds */
-  --color-surface-dark:  15 45 63;     /* #0f2d3f — deep navy, footer / scrolled nav */
+  --rgb-accent:        18 50 78;     /* #12324e — deep navy-blue, hero bg / CTA / dark section backgrounds */
+  --rgb-surface-dark:  15 45 63;     /* #0f2d3f — deep navy, footer / scrolled nav */
 
-  --color-surface:       246 245 242;  /* #f6f5f2 — warm off-white, light section backgrounds */
-  --color-on-surface:    65 65 62;     /* #41413e — text on light surfaces */
+  --rgb-surface:       246 245 242;  /* #f6f5f2 — warm off-white, light section backgrounds */
+  --rgb-on-surface:    65 65 62;     /* #41413e — text on light surfaces */
 }
 
 /* Subtle 80px grid for dark teal sections (hero, process, contact) */
 .bg-grid-overlay {
   background-image:
-    linear-gradient(rgb(var(--color-surface) / 0.022) 1px, transparent 1px),
-    linear-gradient(90deg, rgb(var(--color-surface) / 0.022) 1px, transparent 1px);
+    linear-gradient(rgb(var(--rgb-surface) / 0.022) 1px, transparent 1px),
+    linear-gradient(90deg, rgb(var(--rgb-surface) / 0.022) 1px, transparent 1px);
   background-size: 80px 80px;
 }
 
 /* Denser 32px grid for image placeholder frames */
 .bg-grid-overlay-subtle {
   background-image:
-    linear-gradient(rgb(var(--color-surface) / 0.03) 1px, transparent 1px),
-    linear-gradient(90deg, rgb(var(--color-surface) / 0.03) 1px, transparent 1px);
+    linear-gradient(rgb(var(--rgb-surface) / 0.03) 1px, transparent 1px),
+    linear-gradient(90deg, rgb(var(--rgb-surface) / 0.03) 1px, transparent 1px);
   background-size: 32px 32px;
 }
 
@@ -45,8 +58,8 @@
 }
 
 #site-header[data-scrolled] {
-  background-color: rgb(var(--color-surface-dark) / 0.96);
-  border-bottom-color: rgb(var(--color-surface) / 0.1);
+  background-color: rgb(var(--rgb-surface-dark) / 0.96);
+  border-bottom-color: rgb(var(--rgb-surface) / 0.1);
 }
 
 /* Hero entrance animations */
@@ -72,7 +85,7 @@
 .article-prose {
   font-size: 17px;
   line-height: 1.78;
-  color: rgb(var(--color-on-surface));
+  color: rgb(var(--rgb-on-surface));
 }
 
 .article-prose > * + * {
@@ -85,10 +98,10 @@
   font-weight: 300;
   letter-spacing: -0.015em;
   line-height: 1.25;
-  color: rgb(var(--color-neutral-dark));
+  color: rgb(var(--rgb-neutral-dark));
   margin-top: 3rem;
   padding-top: 2.25rem;
-  border-top: 1px solid rgb(var(--color-neutral-light));
+  border-top: 1px solid rgb(var(--rgb-neutral-light));
   margin-bottom: 0;
 }
 
@@ -97,7 +110,7 @@
   font-weight: 500;
   letter-spacing: -0.01em;
   line-height: 1.35;
-  color: rgb(var(--color-neutral-dark));
+  color: rgb(var(--rgb-neutral-dark));
   margin-top: 2rem;
   margin-bottom: 0;
 }
@@ -113,7 +126,7 @@
 
 /* Links */
 .article-prose a {
-  color: rgb(var(--color-accent));
+  color: rgb(var(--rgb-accent));
   text-decoration: none;
 }
 
@@ -124,7 +137,7 @@
 /* Inline emphasis */
 .article-prose strong {
   font-weight: 500;
-  color: rgb(var(--color-neutral-dark));
+  color: rgb(var(--rgb-neutral-dark));
 }
 
 .article-prose em {
@@ -155,9 +168,9 @@
 
 /* Blockquote */
 .article-prose blockquote {
-  border-left: 2px solid rgb(var(--color-neutral-light));
+  border-left: 2px solid rgb(var(--rgb-neutral-light));
   padding-left: 1.25rem;
-  color: rgb(var(--color-neutral-mid));
+  color: rgb(var(--rgb-neutral-mid));
   font-style: italic;
   margin-left: 0;
   margin-right: 0;
@@ -166,22 +179,22 @@
 /* Horizontal rule */
 .article-prose hr {
   border: none;
-  border-top: 1px solid rgb(var(--color-neutral-light));
+  border-top: 1px solid rgb(var(--rgb-neutral-light));
   margin: 2.5rem 0;
 }
 
 /* Inline code */
 .article-prose code {
   font-size: 0.875em;
-  background: rgb(var(--color-neutral-light) / 0.5);
+  background: rgb(var(--rgb-neutral-light) / 0.5);
   padding: 0.15em 0.4em;
   font-family: ui-monospace, 'Cascadia Code', Consolas, monospace;
 }
 
 /* Code blocks */
 .article-prose pre {
-  background: rgb(var(--color-neutral-dark));
-  color: rgb(var(--color-surface));
+  background: rgb(var(--rgb-neutral-dark));
+  color: rgb(var(--rgb-surface));
   padding: 1.25rem 1.5rem;
   overflow-x: auto;
   font-size: 14px;

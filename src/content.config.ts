@@ -1,4 +1,6 @@
-import { defineCollection, z } from 'astro:content';
+import { defineCollection } from 'astro:content';
+import { glob } from 'astro/loaders';
+import { z } from 'astro/zod';
 
 const SERVICE_CATEGORIES = ['graffiti', 'heritage', 'fire-damage', 'industrial', 'paint-removal', 'surface-preparation'] as const;
 
@@ -7,7 +9,7 @@ const SERVICE_CATEGORIES = ['graffiti', 'heritage', 'fire-damage', 'industrial',
 const PROJECT_CATEGORIES = [...SERVICE_CATEGORIES, 'general'] as const;
 
 const projects = defineCollection({
-  type: 'data',
+  loader: glob({ pattern: '**/*.json', base: './src/content/projects' }),
   schema: ({ image }) =>
     z
       .object({
@@ -34,7 +36,7 @@ const projects = defineCollection({
 });
 
 const blog = defineCollection({
-  type: 'content',
+  loader: glob({ pattern: '**/*.md', base: './src/content/blog' }),
   schema: ({ image }) =>
     z.object({
       title: z.string(),

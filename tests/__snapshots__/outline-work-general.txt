@@ -7,8 +7,8 @@ h1 "General Projects"
 <nav aria-label="Filter projects by category">
 <footer>
 link / "Home"
-link / "Pro City Laser Removal & Restoration"
 link / "Pro City Laser Removal and Restoration"
+link / "Pro CityLaser Removal & Restoration"
 link /about/ "About"
 link /about/ "About"
 link /contact/ "Contact"

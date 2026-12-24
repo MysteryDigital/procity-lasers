@@ -1,5 +1,6 @@
 import { defineConfig } from 'astro/config';
-import tailwind from '@astrojs/tailwind';
+import tailwindcss from '@tailwindcss/vite';
+import { unified } from '@astrojs/markdown-remark';
 import sitemap from '@astrojs/sitemap';
 
 /**
@@ -46,7 +47,6 @@ export default defineConfig({
   site: 'https://www.procitylasers.com',
   trailingSlash: 'always',
   integrations: [
-    tailwind({ applyBaseStyles: false }),
     sitemap({
       filter: (page) => !page.includes('/admin/'),
     }),
@@ -54,7 +54,8 @@ export default defineConfig({
   image: {
     domains: ['img.youtube.com'],
   },
+  vite: { plugins: [tailwindcss()] },
   markdown: {
-    rehypePlugins: [rehypeMidCtaSlot],
+    processor: unified({ rehypePlugins: [rehypeMidCtaSlot] }),
   },
 });
