@@ -1,0 +1,34 @@
+<header>
+link / "Pro City Laser Removal & Restoration"
+<nav aria-label="Main navigation">
+link /services/ "Services"
+link /work/ "Work"
+link /about/ "About"
+link /contact/ "Get in touch"
+link tel:+447878261529 "Call us"
+<main>
+<nav aria-label="Breadcrumb">
+link / "Home"
+link /work/ "Work"
+link /work/paint-removal/ "Paint Removal"
+h1 "Restoration of Ornate Bird Bath, Birmingham"
+link /services/paint-removal/ "Paint Removal service"
+h2 "Discuss your project"
+<form>
+link tel:+447878261529 "07878 261529"
+<footer>
+link / "Pro City Laser Removal and Restoration"
+link tel:+447878261529 "07878 261529"
+link mailto:info@procitylasers.com "info@procitylasers.com"
+link /services/graffiti/ "Graffiti Removal"
+link /services/heritage/ "Heritage Conservation"
+link /services/fire-damage/ "Fire Damage Remediation"
+link /services/industrial/ "Industrial Cleaning"
+link /services/paint-removal/ "Paint Removal"
+link /services/surface-preparation/ "Surface Preparation"
+link /about/ "About"
+link /work/ "Projects"
+link /contact/ "Contact"
+link https://www.procitypainters.co.uk "Pro City Painters ↗"
+link /privacy-policy/ "Privacy Policy"
+link /privacy-policy/ "Cookie policy"

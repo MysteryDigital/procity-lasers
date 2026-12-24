@@ -1,0 +1,43 @@
+<header>
+link / "Pro City Laser Removal & Restoration"
+<nav aria-label="Main navigation">
+link /services/ "Services"
+link /work/ "Work"
+link /about/ "About"
+link /contact/ "Get in touch"
+link tel:+447878261529 "Call us"
+<main>
+<nav aria-label="Breadcrumb">
+link / "Home"
+link /work/ "Work"
+<header>
+h1 "Fire Damage Projects"
+<nav aria-label="Filter projects by category">
+link /work/ "All"
+link /work/graffiti/ "Graffiti"
+link /work/heritage/ "Heritage"
+link /work/fire-damage/ "Fire Damage"
+link /work/industrial/ "Industrial"
+link /work/paint-removal/ "Paint Removal"
+link /work/surface-preparation/ "Surface Preparation"
+link /work/general/ "General"
+link /work/fire-damage/fire-damage-brickwork-cleaning/ "Fire Damage Fire and Soot Remediation, Brickwork Laser cleaning in progress on f"
+link /work/fire-damage/fire-damage-house-exterior/ "Fire Damage Fire Damaged House Exterior view of fire and smoke damage to a resid"
+link /work/fire-damage/premises-manchester/ "Fire Damage Domestic Fire Damage, Manchester Laser soot and char remediation on "
+link /work/fire-damage/window-frame-soot-removal/ "Fire Damage Soot Removal from Window Masonry Precision smoke and carbon remediat"
+<footer>
+link / "Pro City Laser Removal and Restoration"
+link tel:+447878261529 "07878 261529"
+link mailto:info@procitylasers.com "info@procitylasers.com"
+link /services/graffiti/ "Graffiti Removal"
+link /services/heritage/ "Heritage Conservation"
+link /services/fire-damage/ "Fire Damage Remediation"
+link /services/industrial/ "Industrial Cleaning"
+link /services/paint-removal/ "Paint Removal"
+link /services/surface-preparation/ "Surface Preparation"
+link /about/ "About"
+link /work/ "Projects"
+link /contact/ "Contact"
+link https://www.procitypainters.co.uk "Pro City Painters ↗"
+link /privacy-policy/ "Privacy Policy"
+link /privacy-policy/ "Cookie policy"
