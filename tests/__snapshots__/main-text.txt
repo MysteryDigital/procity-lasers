@@ -268,44 +268,22 @@ Brief project description *
 Send enquiry
 Prefer to call? 07878 261529
 
-## /work/
-Our Work
-Before-and-after project photography across all six service areas. Use the filters to browse by type of work.
-All
-Graffiti
-Heritage
-Fire Damage
-Industrial
-Paint Removal
-Surface Preparation
-General
-Fire Damage
-Fire and Soot Remediation, Brickwork
-Laser cleaning in progress on fire and soot damaged brickwork.
-Fire Damage
-Fire Damaged House
-Exterior view of fire and smoke damage to a residential property prior to laser cleaning.
-Surface Preparation
-Fire Escape Staircase, Surface Preparation
-Rust and coating removal carried out ahead of repainting a commercial metal fire escape staircase, restoring the treads and frame to a sound, weather-ready finish.
-Paint Removal
-Restoration of Ornate Bird Bath, Birmingham
-Precision paint stripping and rust removal from a decorative metal bird bath.
-Graffiti
-Peterborough Cathedral, Graffiti Removal
-We carried out laser cleaning work at Peterborough Cathedral, by removing graffiti from the historic stonework at no cost to the Cathedral. Peterborough Cathedral is part of the fabric of Peterborough, and we wanted to help by using our specialist laser cleaning technology, which is a precise, non-abrasive, and environmentally friendly method that's especially suited to delicate and historic surfaces. It was a privilege to be able to offer our time to help preserve such an important part of Peterborough's heritage.
-Heritage
-Peterborough Cathedral, Graffiti Removal
-We carried out laser cleaning work at Peterborough Cathedral, by removing graffiti from the historic stonework at no cost to the Cathedral. Peterborough Cathedral is part of the fabric of Peterborough, and we wanted to help by using our specialist laser cleaning technology, which is a precise, non-abrasive, and environmentally friendly method that's especially suited to delicate and historic surfaces. It was a privilege to be able to offer our time to help preserve such an important part of Peterborough's heritage.
-Fire Damage
-Domestic Fire Damage, Manchester
-Laser soot and char remediation on brickwork following a residential fire.
-Industrial
-External Staircase Refurbishment
-Corrosion and failed coatings removed from a residential block's steel escape stair ahead of repainting and anti-slip nosing.
-Graffiti
-Metropolitan Underpass, London
-Concrete infrastructure — repeat graffiti removal.
-Fire Damage
-Soot Removal from Window Masonry
-Precision smoke and carbon remediation around window detailing.
+## /contact/
+Home
+›
+Contact
+Get in touch
+We respond to all enquiries within one working day. For urgent projects, call directly.
+PHONE
+07878 261529
+01733 248117
+EMAIL
+info@procitylasers.com
+COVERAGE
+UK nationwide
+Send an enquiry
+Name *
+Company / Organisation
+Email *
+Project description *
+Send enquiry
